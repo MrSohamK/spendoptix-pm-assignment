@@ -1,0 +1,54 @@
+row_or_property,check,detail
+1,Missing planning fields,"deal_id, seller_account, measurement_period, geo_coverage, joint_audience_reach_m, last_feed_update"
+1,Mixed taxonomy,"Source platform mixes content, surface or device; check device mapping"
+2,Missing planning fields,"deal_id, seller_account, measurement_period, geo_coverage, joint_audience_reach_m, last_feed_update"
+3,Missing planning fields,"deal_id, seller_account, measurement_period, geo_coverage, joint_audience_reach_m, last_feed_update"
+3,Mixed taxonomy,"Source platform mixes content, surface or device; check device mapping"
+3,Unknown device,Cannot assume mobile
+3,Supply hold,Review deal eligibility
+4,Missing planning fields,"deal_id, seller_account, measurement_period, geo_coverage, joint_audience_reach_m, last_feed_update"
+4,Mixed taxonomy,"Source platform mixes content, surface or device; check device mapping"
+4,Unknown device,Cannot assume mobile
+4,Supply hold,Review deal eligibility
+5,Missing planning fields,"deal_id, seller_account, measurement_period, geo_coverage, joint_audience_reach_m, last_feed_update"
+5,Supply hold,Review deal eligibility
+6,Missing planning fields,"deal_id, seller_account, measurement_period, geo_coverage, joint_audience_reach_m, last_feed_update"
+6,Mixed taxonomy,"Source platform mixes content, surface or device; check device mapping"
+6,Unknown device,Cannot assume mobile
+7,Missing planning fields,"deal_id, seller_account, measurement_period, geo_coverage, joint_audience_reach_m, last_feed_update"
+7,Mixed taxonomy,"Source platform mixes content, surface or device; check device mapping"
+7,Unknown device,Cannot assume mobile
+8,Missing planning fields,"deal_id, seller_account, measurement_period, geo_coverage, joint_audience_reach_m, last_feed_update"
+8,Mixed taxonomy,"Source platform mixes content, surface or device; check device mapping"
+8,Unknown device,Cannot assume mobile
+9,Missing planning fields,"deal_id, seller_account, measurement_period, geo_coverage, joint_audience_reach_m, last_feed_update"
+9,Mixed taxonomy,"Source platform mixes content, surface or device; check device mapping"
+9,Unknown device,Cannot assume mobile
+10,Missing planning fields,"deal_id, seller_account, measurement_period, geo_coverage, joint_audience_reach_m, last_feed_update"
+10,Mixed taxonomy,"Source platform mixes content, surface or device; check device mapping"
+10,Unknown device,Cannot assume mobile
+11,Missing planning fields,"deal_id, seller_account, measurement_period, geo_coverage, joint_audience_reach_m, last_feed_update"
+11,Mixed taxonomy,"Source platform mixes content, surface or device; check device mapping"
+11,Unknown device,Cannot assume mobile
+12,Missing planning fields,"deal_id, seller_account, measurement_period, geo_coverage, joint_audience_reach_m, last_feed_update"
+12,Mixed taxonomy,"Source platform mixes content, surface or device; check device mapping"
+12,Unknown device,Cannot assume mobile
+13,Missing planning fields,"deal_id, seller_account, measurement_period, geo_coverage, joint_audience_reach_m, last_feed_update"
+13,Mixed taxonomy,"Source platform mixes content, surface or device; check device mapping"
+13,Language label,"'Telugu, Tamil, +\nHindi'"
+14,Missing planning fields,"deal_id, seller_account, measurement_period, geo_coverage, joint_audience_reach_m, last_feed_update"
+14,Mixed taxonomy,"Source platform mixes content, surface or device; check device mapping"
+14,Language label,'Multilingual'
+14,Unknown device,Cannot assume mobile
+15,Missing planning fields,"deal_id, seller_account, measurement_period, geo_coverage, joint_audience_reach_m, last_feed_update"
+15,Mixed taxonomy,"Source platform mixes content, surface or device; check device mapping"
+15,Unknown device,Cannot assume mobile
+15,Supply hold,Review deal eligibility
+16,Missing planning fields,"deal_id, seller_account, measurement_period, geo_coverage, joint_audience_reach_m, last_feed_update"
+16,Mixed taxonomy,"Source platform mixes content, surface or device; check device mapping"
+16,Unknown device,Cannot assume mobile
+"12,13",Potential same property,way2news | app; may be different placements
+All,Repeated floor,INR 80 on 3 rows; not necessarily incorrect
+All,Repeated floor,INR 60 on 9 rows; not necessarily incorrect
+tv9hindi.com,Audience total,Household income: 101% (check rounding/base)
+tv9hindi.com,Unmatched audience,Do not attach to another inventory row
